@@ -1,0 +1,115 @@
+export function createSeedUsers() {
+  return [
+    {
+      id: 1,
+      username: 'admin',
+      email: 'elena.vance@harbordesk.local',
+      password: 'Admin123!',
+      role: 'admin',
+      fullName: 'Elena Vance',
+      department: 'Operations',
+      title: 'Operations Lead',
+      bio: 'Oversees team accounts, onboarding, and internal documentation.',
+      tier: 'staff',
+      createdAt: '2026-01-08 09:00',
+      lastLogin: null,
+    },
+    {
+      id: 2,
+      username: 'user1',
+      email: 'marcus.reed@harbordesk.local',
+      password: 'User123!',
+      role: 'user',
+      fullName: 'Marcus Reed',
+      department: 'Customer Support',
+      title: 'Support Specialist',
+      bio: 'Handles billing inquiries and account setup requests.',
+      tier: 'standard',
+      createdAt: '2026-01-14 10:15',
+      lastLogin: null,
+    },
+    {
+      id: 3,
+      username: 'user2',
+      email: 'priya.nair@harbordesk.local',
+      password: 'User123!',
+      role: 'user',
+      fullName: 'Priya Nair',
+      department: 'Quality Assurance',
+      title: 'QA Coordinator',
+      bio: 'Reviews weekly release checklists and tracks open ticket notes.',
+      tier: 'standard',
+      createdAt: '2026-01-19 14:30',
+      lastLogin: null,
+    },
+  ];
+}
+
+export const WORKSPACE_FILES = [
+  {
+    name: 'sample.txt',
+    path: 'documents/sample.txt',
+    restricted: false,
+    content: [
+      'Harbor Desk — Team Welcome Note',
+      '---------------------------------',
+      'Welcome to the internal team portal.',
+      '',
+      'Use the sidebar to update your contact details, look up coworkers',
+      'in the directory, and read shared documents stored in this workspace.',
+    ].join('\n'),
+  },
+  {
+    name: 'onboarding.txt',
+    path: 'documents/onboarding.txt',
+    restricted: false,
+    content: [
+      'New Member Checklist',
+      '--------------------',
+      '1. Sign in with your assigned username and password.',
+      '2. Review your department and email under Settings.',
+      '3. Check the Directory to confirm your team listing.',
+    ].join('\n'),
+  },
+  {
+    name: 'release_notes.txt',
+    path: 'documents/release_notes.txt',
+    restricted: false,
+    content: [
+      'Harbor Desk Updates',
+      '-------------------',
+      '- Added profile pages reachable by member ID.',
+      '- Added shared document reader for team text notes.',
+      '- Added self-service password reset flow.',
+    ].join('\n'),
+  },
+  {
+    name: 'config_backup.conf',
+    path: 'internal/config_backup.conf',
+    restricted: true,
+    content: [
+      '# Internal Application Configuration (placeholder)',
+      'app_env = staging',
+      'debug_output = true',
+      'session_prefix = sess_',
+      'storage_mode = memory',
+      'mail_transport = local_preview',
+    ].join('\n'),
+  },
+];
+
+export const STATUS_SNAPSHOT = {
+  service: 'harbor-desk-web',
+  environment: 'staging',
+  debugMode: true,
+  database: 'in-memory',
+  sessionPrefix: 'sess_',
+  authResetMode: 'local_preview',
+  lastBuild: '2026-02-11 08:40',
+  traceSample: [
+    'TypeError: Cannot read properties of undefined (reading "department")',
+    '  at loadMemberRecord (static/app.js:312:19)',
+    '  at renderRoute (static/app.js:641:11)',
+    '  env=staging debug=true storage=memory',
+  ],
+};

@@ -1,0 +1,45 @@
+{
+  "appName": "VULN v1",
+  "mode": "in-memory-sandbox",
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "email": "admin@lab.local",
+      "password": "Admin123!",
+      "role": "admin",
+      "fullName": "Elena Vance",
+      "department": "Laboratory Operations",
+      "bio": "Synthetic administrator account seeded at startup for role and management exercises.",
+      "tier": "elevated",
+      "createdAt": "2026-01-01 09:00",
+      "lastLogin": null
+    },
+    {
+      "id": 2,
+      "username": "user1",
+      "email": "user1@lab.local",
+      "password": "User123!",
+      "role": "user",
+      "fullName": "Marcus Reed",
+      "department": "Quality Engineering",
+      "bio": "Standard test account used to practice access control and profile isolation checks.",
+      "tier": "standard",
+      "createdAt": "2026-01-02 10:15",
+      "lastLogin": null
+    },
+    {
+      "id": 3,
+      "username": "user2",
+      "email": "user2@lab.local",
+      "password": "User123!",
+      "role": "user",
+      "fullName": "Priya Nair",
+      "department": "Application Support",
+      "bio": "Second standard test account used for multi-user record boundary comparisons.",
+      "tier": "standard",
+      "createdAt": "2026-01-03 14:30",
+      "lastLogin": null
+    }
+  ]
+}

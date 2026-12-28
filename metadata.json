@@ -1,0 +1,6 @@
+{
+  "name": "VULN v1",
+  "description": "Educational cybersecurity practice laboratory with in-memory accounts, admin management, and 10 interactive vulnerability modules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
